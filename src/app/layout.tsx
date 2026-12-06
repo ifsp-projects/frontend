@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next'
 import { getServerSession } from 'next-auth'
 import { Albert_Sans } from 'next/font/google'
+import Script from 'next/script'
 import { Toaster } from 'sonner'
 
 import { authOptions } from '@/lib/auth'
@@ -48,6 +49,15 @@ export default async function RootLayout({
           crossOrigin="use-credentials"
           href="https://us-assets.i.posthog.com"
           rel="preconnect"
+        />
+        <meta content="ca-pub-7130783022192311" name="google-adsense-account" />
+
+        <Script
+          crossOrigin="anonymous"
+          id="google-adsense"
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7130783022192311"
+          strategy="afterInteractive"
+          async
         />
       </head>
       <body
